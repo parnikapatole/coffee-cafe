@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roast & Revel - Savor the Perfect Brew!</title>
+  <meta name="description" content="Savor the finest coffee crafted by passionate baristas. Visit Roast & Revel today for premium espresso, lattes, cold brew, and a cozy atmosphere.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-text">Roast & Revel</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active" id="link-home">Home</a>
+        <a href="#features" class="nav-link" id="link-features">Features</a>
+        <a href="#why-choose-us" class="nav-link" id="link-about">Our Story</a>
+        <a href="#offers" class="nav-link" id="link-offers">Offers</a>
+        <a href="#booking-section" class="nav-link" id="link-booking">Booking</a>
+        <a href="#reviews" class="nav-link" id="link-reviews">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-book-trigger" id="nav-book-btn">Book Table</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title animate-up">Savor the Perfect Brew!</h1>
+        <p class="hero-subtitle animate-up">Cozy vibes, rich aroma, and the finest beans. Enjoy a perfect cup of coffee crafted just for you by our master baristas.</p>
+        <div class="hero-buttons animate-up">
+          <a href="#offers" class="btn btn-primary" id="hero-menu-btn">Explore Menu</a>
+          <button class="btn btn-secondary btn-book-trigger" id="hero-book-btn">Book Table</button>
+        </div>
+      </div>
+      <div class="hero-image-wrapper animate-fade">
+        <div class="hero-image-bg"></div>
+        <img src="assets/hero_coffee.png" alt="Steaming Coffee Cup" class="hero-image" id="hero-img">
+        <div class="steam-container">
+          <div class="steam-line line-1"></div>
+          <div class="steam-line line-2"></div>
+          <div class="steam-line line-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <h2 class="section-title">Features</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card" id="feat-espresso">
+        <div class="feature-icon-wrapper">
+          <img src="assets/espresso.png" alt="Espresso" class="feature-card-img">
+        </div>
+        <h3 class="feature-name">Espresso</h3>
+        <p class="feature-desc">Rich, intense, and full-bodied espresso shots made from dark roast single-origin beans.</p>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card" id="feat-latte">
+        <div class="feature-icon-wrapper">
+          <img src="assets/latte.png" alt="Latte" class="feature-card-img">
+        </div>
+        <h3 class="feature-name">Latte</h3>
+        <p class="feature-desc">Smooth espresso poured over creamy steamed milk and topped with delicate, velvety microfoam.</p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card" id="feat-cappuccino">
+        <div class="feature-icon-wrapper">
+          <img src="assets/cappuccino.png" alt="Cappuccino" class="feature-card-img">
+        </div>
+        <h3 class="feature-name">Cappuccino</h3>
+        <p class="feature-desc">Perfectly balanced thirds of strong espresso, warm steamed milk, and thick, pillowy foam.</p>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card" id="feat-coldbrew">
+        <div class="feature-icon-wrapper">
+          <img src="assets/coldbrew.png" alt="Cold Brew" class="feature-card-img">
+        </div>
+        <h3 class="feature-name">Cold Brew</h3>
+        <p class="feature-desc">Slow-steeped for 24 hours to extract maximum smoothness with low acidity and a high kick.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info & Opening Hours Section -->
+  <section class="info-section" id="why-choose-us">
+    <div class="info-container">
+      <!-- Why Choose Us block -->
+      <div class="info-block info-left">
+        <h2 class="info-title">Why Choose Us?</h2>
+        <p class="info-text">We source only the finest arabica beans from sustainable, ethical farms. Every single cup is roasted locally and brewed to perfection by certified baristas who treat coffee-making as an art form.</p>
+        <div class="info-img-box">
+          <img src="assets/choose_us_coffee.png" alt="Pouring latte art" class="info-img" id="about-img">
+        </div>
+        <a href="#offers" class="btn btn-primary" id="info-explore-btn">Explore Menu</a>
+      </div>
+
+      <!-- Opening Hours block -->
+      <div class="info-block info-right">
+        <div class="hours-card">
+          <div class="hours-badge">Open Everyday</div>
+          <h3 class="hours-title">2:00 pm - 10:00 pm</h3>
+          <p class="hours-subtitle">Visit us or place an reservation for your custom event or private workspace.</p>
+          <div class="hours-beans">
+            <span class="bean"></span>
+            <span class="bean"></span>
+            <span class="bean"></span>
+          </div>
+          <button class="btn btn-accent btn-book-trigger" id="hours-book-btn">Book a Table</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offers ("Morning Happy") -->
+  <section class="offers-section" id="offers">
+    <div class="offers-container">
+      <div class="offers-left">
+        <div class="offers-badge">Chef's Special Selection</div>
+        <h2 class="offers-heading">Morning Happy -</h2>
+        <p class="offers-sub">Start your day with premium handcrafted drinks at exceptional prices. Choose from our curated menu selection below.</p>
+        <div class="offers-actions">
+          <a href="#booking-section" class="btn btn-primary" id="offers-book-link">Book VIP Room</a>
+        </div>
+
+        <!-- Interactive Cart Preview -->
+        <div class="cart-preview" id="cart-preview">
+          <h4 class="cart-title">Selected for Order</h4>
+          <ul class="cart-items" id="cart-items">
+            <li class="empty-cart-msg">No items added yet. Click 'Add to Order' below!</li>
+          </ul>
+          <div class="cart-total" id="cart-total" style="display: none;">
+            <span>Total Estimated:</span>
+            <span class="total-price" id="total-price">$0.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="offers-right">
+        <div class="offers-grid">
+          <!-- Item 1 -->
+          <div class="offer-item" id="offer-1" data-name="Mocha Latte" data-price="4.50">
+            <div class="offer-img-box">
+              <span class="offer-price">$4.50</span>
+              <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80" alt="Mocha Latte" class="offer-item-img">
+            </div>
+            <h3 class="offer-item-title">Mocha Latte</h3>
+            <p class="offer-item-desc">Premium dark chocolate mixed with espresso and creamy milk.</p>
+            <button class="btn-add-cart" aria-label="Add Mocha Latte to order">+ Add to Order</button>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="offer-item" id="offer-2" data-name="Vanilla Cappuccino" data-price="4.80">
+            <div class="offer-img-box">
+              <span class="offer-price">$4.80</span>
+              <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=400&q=80" alt="Vanilla Cappuccino" class="offer-item-img">
+            </div>
+            <h3 class="offer-item-title">Vanilla Cappuccino</h3>
+            <p class="offer-item-desc">Espresso blended with sweet French vanilla bean syrup and extra foam.</p>
+            <button class="btn-add-cart" aria-label="Add Vanilla Cappuccino to order">+ Add to Order</button>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="offer-item" id="offer-3" data-name="Caramel Macchiato" data-price="5.20">
+            <div class="offer-img-box">
+              <span class="offer-price">$5.20</span>
+              <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=400&q=80" alt="Caramel Macchiato" class="offer-item-img">
+            </div>
+            <h3 class="offer-item-title">Caramel Macchiato</h3>
+            <p class="offer-item-desc">Rich caramel drizzle layered over vanilla syrup, milk, and espresso.</p>
+            <button class="btn-add-cart" aria-label="Add Caramel Macchiato to order">+ Add to Order</button>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="offer-item" id="offer-4" data-name="Classic Americano" data-price="3.80">
+            <div class="offer-img-box">
+              <span class="offer-price">$3.80</span>
+              <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=400&q=80" alt="Classic Americano" class="offer-item-img">
+            </div>
+            <h3 class="offer-item-title">Classic Americano</h3>
+            <p class="offer-item-desc">Double shot of signature espresso topped with hot purified water.</p>
+            <button class="btn-add-cart" aria-label="Add Classic Americano to order">+ Add to Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Grid Gallery Section -->
+  <section class="gallery-section">
+    <div class="section-header">
+      <h2 class="section-title">Visit Us TODAY</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-row">
+      <div class="gallery-item">
+        <div class="gallery-img-wrapper">
+          <div class="gallery-overlay"><h4>Aromatic Latte</h4></div>
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=400&q=80" alt="Aromatic Latte" class="gallery-img">
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-wrapper">
+          <div class="gallery-overlay"><h4>Barista Special</h4></div>
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80" alt="Barista Special" class="gallery-img">
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-wrapper">
+          <div class="gallery-overlay"><h4>Cortado Smooth</h4></div>
+          <img src="https://images.unsplash.com/photo-1572286258217-40142c1c6a70?auto=format&fit=crop&w=400&q=80" alt="Cortado Smooth" class="gallery-img">
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-wrapper">
+          <div class="gallery-overlay"><h4>Strong Espresso</h4></div>
+          <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=400&q=80" alt="Strong Espresso" class="gallery-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Booking Form Section -->
+  <section class="booking-section" id="booking-section">
+    <div class="booking-container">
+      <div class="booking-form-wrapper">
+        <h2 class="booking-title">Reserve a Table</h2>
+        <p class="booking-sub">Choose your preferred date, time, and sitting preference. We will save a hot spot for you!</p>
+        <form class="booking-form" id="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-name">Full Name</label>
+              <input type="text" id="book-name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="book-email">Email Address</label>
+              <input type="email" id="book-email" required placeholder="john@example.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-date">Date</label>
+              <input type="date" id="book-date" required>
+            </div>
+            <div class="form-group">
+              <label for="book-time">Time</label>
+              <input type="time" id="book-time" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-guests">Number of Guests</label>
+              <select id="book-guests" required>
+                <option value="1">1 Person</option>
+                <option value="2" selected>2 People</option>
+                <option value="4">4 People</option>
+                <option value="6">6+ People</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="book-seating">Seating Preference</label>
+              <select id="book-seating" required>
+                <option value="window">Window Side</option>
+                <option value="cosy">Cozy Corner</option>
+                <option value="lounge">Outdoor Lounge</option>
+                <option value="bar">Bar Stool</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="book-submit-btn">Confirm Reservation</button>
+        </form>
+        <div class="booking-success" id="booking-success" style="display: none;">
+          <div class="success-icon">✓</div>
+          <h3>Reservation Confirmed!</h3>
+          <p>We've reserved your table. A confirmation email has been sent to your address.</p>
+          <button class="btn btn-secondary" id="book-another-btn">Book Another Table</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews & Testimonials Section -->
+  <section class="reviews-section" id="reviews">
+    <div class="section-header">
+      <h2 class="section-title">What Our Guests Say</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="reviews-container">
+      <div class="reviews-slider" id="reviews-slider">
+        <!-- Review 1 -->
+        <div class="review-card active" id="review-1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The mocha latte is absolute heaven! The cozy atmosphere combined with friendly staff makes Coffee Cafe my absolute favorite study and work spot."</p>
+          <div class="review-author">
+            <div class="author-avatar avatar-1"></div>
+            <div class="author-info">
+              <h4 class="author-name">Olivia Davis</h4>
+              <p class="author-title">Frequent Guest</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card" id="review-2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Incredible espresso! The baristas really know their craft. Plus, their reservation system is super quick and seamless."</p>
+          <div class="review-author">
+            <div class="author-avatar avatar-2"></div>
+            <div class="author-info">
+              <h4 class="author-name">Matthew Carson</h4>
+              <p class="author-title">Local Coffee Critic</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card" id="review-3">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Best cold brew in town! The flavor is incredibly smooth and chocolatey. Cozy atmosphere is perfect for weekend reading."</p>
+          <div class="review-author">
+            <div class="author-avatar avatar-3"></div>
+            <div class="author-info">
+              <h4 class="author-name">Sophia Gutierrez</h4>
+              <p class="author-title">Regular Patron</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-dots" id="reviews-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Popup for booking (triggered by multiple buttons) -->
+  <div class="modal" id="booking-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Close Modal">&times;</button>
+      <div class="modal-body">
+        <!-- Reusing same booking form concept inside modal -->
+        <h2 class="booking-title">Quick Booking</h2>
+        <p class="booking-sub">Confirm details below to secure your coffee table instantly.</p>
+        <form class="booking-form" id="modal-booking-form">
+          <div class="form-group">
+            <label for="modal-book-name">Full Name</label>
+            <input type="text" id="modal-book-name" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="modal-book-email">Email</label>
+            <input type="email" id="modal-book-email" required placeholder="john@example.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="modal-book-date">Date</label>
+              <input type="date" id="modal-book-date" required>
+            </div>
+            <div class="form-group">
+              <label for="modal-book-time">Time</label>
+              <input type="time" id="modal-book-time" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="modal-book-submit">Book Now</button>
+        </form>
+        <div class="booking-success" id="modal-booking-success" style="display: none;">
+          <div class="success-icon">✓</div>
+          <h3>Spot Saved!</h3>
+          <p>We'll see you there. A confirmation receipt has been sent.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand-col">
+        <h3 class="footer-logo">Roast & Revel</h3>
+        <p class="footer-desc">Premium handcrafted coffee, freshly roasted beans, and warm cozy vibes. Brewed with love, served with joy.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#why-choose-us">Our Story</a></li>
+          <li><a href="#offers">Special Offers</a></li>
+          <li><a href="#booking-section">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col contact-col">
+        <h4>Contact Us</h4>
+        <p>📍 123 Coffee Bean St, Brewtown</p>
+        <p>📞 +1 (555) 123-4567</p>
+        <p>✉️ hello@premiumcoffee.com</p>
+      </div>
+      <div class="footer-col newsletter-col">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive news, special deals, and bean brewing tips.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Your email address" required id="newsletter-email">
+          <button type="submit" class="btn btn-accent" id="newsletter-btn">Join</button>
+        </form>
+        <p class="newsletter-success" id="newsletter-success" style="display:none;">Thank you for subscribing!</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Roast & Revel. Designed for visual excellence and premium vibes.</p>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
